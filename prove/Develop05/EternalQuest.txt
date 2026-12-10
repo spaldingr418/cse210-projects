@@ -1,0 +1,4 @@
+Score|15
+Lifestyle|Smile more|True
+Lifestyle|Enjoy the sunshine.|True
+Physical Health|Go for a walk.|True
