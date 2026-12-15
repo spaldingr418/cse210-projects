@@ -88,7 +88,7 @@ class Program
         Console.Write("Distance (miles): ");
         double distance = double.Parse(Console.ReadLine());
 
-        exercises.Add(newCycling(date, duration, distance));
+        exercises.Add(new Cycling(date, duration, distance));
 
         Console.WriteLine("Cycling workout added.");
         Pause();

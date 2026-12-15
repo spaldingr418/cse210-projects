@@ -24,7 +24,7 @@ public class Cycling : Exercise
         return _duration / _distance;
     }
 
-    public override string GetSummary()
+    public new string GetSummary()
     {
         return $"{_date} Cycling({_duration}) - Distance: {GetDistance():F2} miles, Speed: {GetSpeed():F2} mph, Pace: {GetPace():F2} min per mile";
     }
